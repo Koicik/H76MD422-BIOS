@@ -1,5 +1,7 @@
 # 华南金牌 H76MD422（B760M-D4 V2.0）BIOS 微码更新包
 
+**中文** ｜ [English](README.en.md)　·　整包下载：[Releases](../../releases)　·　姊妹仓库：[0x137 版](https://github.com/Koicik/H76MD422-BIOS-137)
+
 把这块主板的 BIOS 实际加载的 CPU 微码从 **0x104** 换成 **0x133**，并附带一支开箱即用的 UEFI 刷写 U 盘套件和原状态回滚镜像。
 
 > 适用主板：华南金牌 B760M-D4 V2.0（固件代号 H76MD422），基于厂商 2025-09-18 发布的 "更新 12F / PCIE 4.0" 版本改造。
